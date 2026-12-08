@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Rediriger quelqu'un vers un lien</h1>
+    <hr>
+    <p>Pour rediriger quelqu'un vers un lien donné, on utilise la balise a et son attribut href</p>
+    <h3>vers le lien de google</h3>
+    <a href="https://google.com/">lien vers google</a>
+    <p>Mais dans ce cas, le lien vient écraser automatiquement notre page web; pour éviter que cela se produise, ie si on veut que si quelqu'un clique sur le lien que ça soit plutôt un nouvel onglet qui s'ajoute, il faut proceder avec target=blank</p>
+    <a href="https://google.com/" target="_blank">lien vers google</a>
+
+    <p>Maintenant supposons qu'on veuille créer un lien pour que ça redirige vers un lien interne à notre propre site: il suffi de créer un autre doc html</p>
+    <a href="contact.html" target="_blank">Contactez-nous</a>
+    <p>Si le fichier contact.html n'était pas dans le même dossier que lien.html, alors il suffit de mettre le nom du dossier suivi de /(dossier/contact.html)</p>
+
+</body>
+</html>
